@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">mgi</string>
+    <string name="quit_confirmation">"Are You Sure "</string>
+    <string name="confirm_quit">"Yes "</string>
+    <string name="cancel">Cancel</string>
+    <string name="progress_loss_warning">"You are authorising this "</string>
+    <string name="password">Password</string>
+    <string name="email">username</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_in_subtitle">"Please Enter Yor Credentials to login "</string>
+    <string name="remember_me">"remember me "</string>
+    <string name="forgot_password">forgot password</string>
+</resources>

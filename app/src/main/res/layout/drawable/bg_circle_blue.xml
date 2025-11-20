@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Defines a solid blue circular shape for the edit icon button.
+     This shape is placed over the profile picture (in the main layout) to make the edit button stand out. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Solid color for the circle (Matching the blue theme: #42A5F5) -->
+    <solid android:color="@color/wedding_one" />
+</shape>

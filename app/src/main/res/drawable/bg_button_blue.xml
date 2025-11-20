@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Defines the solid blue background with rounded corners for the primary button. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Solid color for the button (matching the blue theme: #42A5F5) -->
+    <solid android:color="@color/teal_one" />
+
+    <!-- Corner radius for the rounded edges -->
+    <corners android:radius="12dp" />
+</shape>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Checked state (Red background) -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#E63946" />
+            <corners android:radius="24dp" />
+            <stroke android:color="#E63946" android:width="2dp" />
+        </shape>
+    </item>
+    <!-- Unchecked state (Light gray background) -->
+    <item android:state_checked="false">
+        <shape android:shape="rectangle">
+            <solid android:color="#F5F5F5" />
+            <corners android:radius="24dp" />
+            <stroke android:color="#E0E0E0" android:width="2dp" />
+        </shape>
+    </item>
+</selector>

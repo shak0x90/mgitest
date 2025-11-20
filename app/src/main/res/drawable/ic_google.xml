@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- This vector is a common representation of the Google "G" logo -->
+
+    <!-- Blue part -->
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657 -6.08,8 -11.303,8c-6.627,0 -12,-5.373 -12,-12s5.373,-12 12,-12c3.059,0 5.842,1.154 7.961,3.039l5.657,-5.657C34.046,6.053 29.268,4 24,4C12.955,4 4,12.955 4,24s8.955,20 20,20s20,-8.955 20,-20C44,22.659 43.862,21.35 43.611,20.083z" />
+
+    <!-- Green part -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237 -2.23,4.14 -4.082,5.571l0.001,-0.001l-5.657,5.657C34.046,38.053 38.824,36 42.199,32.619C44.44,30.22 45,27.1 45,24C45,22.659 44.862,21.35 44.611,20.083z" />
+
+    <!-- Yellow part -->
+    <path
+        android:fillColor="#FBBC05"
+        android:pathData="M24,44c5.166,0 9.86,-1.977 13.409,-5.192l-5.657,-5.657C30.16,35.031 27.208,36 24,36c-5.223,0 -9.65,-3.343 -11.303,-8H4.917v5.893C8.466,40.023 15.61,44 24,44z" />
+
+    <!-- Red part -->
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M24,12c3.059,0 5.842,1.154 7.961,3.039l5.657,-5.657C34.046,6.053 29.268,4 24,4C15.61,4 8.466,7.977 4.917,13.893H12.7C14.35,8.343 18.777,4 24,4z" />
+</vector>

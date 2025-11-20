@@ -1,0 +1,70 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+  <path
+      android:pathData="M161.39,187.21c-20.09,0 -40.19,-7.65 -55.48,-22.95c-30.6,-30.6 -30.6,-80.38 0,-110.97c30.6,-30.6 80.38,-30.59 110.97,0c30.59,30.59 30.59,80.37 0,110.97C201.58,179.56 181.48,187.21 161.39,187.21zM161.39,46.83c-15.87,0 -31.74,6.04 -43.82,18.12c-24.16,24.16 -24.16,63.48 0,87.65c24.17,24.16 63.48,24.15 87.64,0c24.16,-24.17 24.16,-63.48 0,-87.65C193.13,52.87 177.26,46.83 161.39,46.83z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="@color/PcmlERed"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M40.16,254.31c-6.22,0 -12.45,-2.37 -17.19,-7.11c-4.59,-4.59 -7.12,-10.7 -7.12,-17.19c0,-6.49 2.53,-12.6 7.12,-17.19L95.85,139.94c3.22,-3.22 8.44,-3.22 11.66,0c3.22,3.22 3.22,8.44 0,11.66L34.63,224.48c-1.48,1.48 -2.29,3.44 -2.29,5.53c0,2.09 0.81,4.05 2.29,5.53c3.05,3.04 8.01,3.04 11.05,0l72.77,-72.78c3.22,-3.22 8.44,-3.22 11.66,0c3.22,3.22 3.22,8.44 0,11.66L57.35,247.2C52.61,251.93 46.39,254.31 40.16,254.31z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="@color/PcmlERed"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M182.95,84.5c-1.57,0 -3.16,-0.45 -4.56,-1.39c-8.86,-5.9 -19.95,-6.85 -29.67,-2.54c-4.17,1.84 -9.03,-0.03 -10.88,-4.19c-1.85,-4.16 0.03,-9.04 4.19,-10.89c14.9,-6.61 31.91,-5.17 45.5,3.89c3.79,2.53 4.82,7.65 2.29,11.43C188.24,83.21 185.62,84.5 182.95,84.5z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="@color/PcmlERed"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M161.25,156.12c-6.55,0 -13.1,-1.35 -19.21,-4.06c-4.16,-1.85 -6.04,-6.72 -4.19,-10.88c1.84,-4.16 6.72,-6.05 10.88,-4.19c7.96,3.53 17.08,3.53 25.04,0c12.01,-5.33 19.34,-17.7 18.24,-30.79c-0.38,-4.54 2.99,-8.53 7.53,-8.91c4.52,-0.38 8.53,2.99 8.91,7.53c1.69,20.08 -9.56,39.07 -27.99,47.25C174.35,154.77 167.8,156.12 161.25,156.12z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="@color/PcmlERed"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M41.52,168.3L24.1,168.3c-4.56,0 -8.25,-3.69 -8.25,-8.25s3.69,-8.25 8.25,-8.25l17.42,0c4.56,0 8.25,3.69 8.25,8.25S46.08,168.3 41.52,168.3z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="#A0A0A0"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M61.23,118.16L24.1,118.16c-4.56,0 -8.25,-3.69 -8.25,-8.25s3.69,-8.25 8.25,-8.25l37.13,0c4.56,0 8.25,3.69 8.25,8.25S65.79,118.16 61.23,118.16z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="#A0A0A0"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M67.57,68.03L24.1,68.03c-4.56,0 -8.25,-3.69 -8.25,-8.25s3.69,-8.25 8.25,-8.25l43.47,0c4.56,0 8.25,3.69 8.25,8.25S72.13,68.03 67.57,68.03z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="#A0A0A0"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M231.61,17.9L24.1,17.9c-4.56,0 -8.25,-3.69 -8.25,-8.25S19.55,1.41 24.1,1.41l207.51,0c4.56,0 8.25,3.69 8.25,8.25S236.17,17.9 231.61,17.9z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="#A0A0A0"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+</vector>

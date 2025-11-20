@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Defines a white circular background, often used as a border or container mask for the profile image. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- White fill color (matching the CardView background) -->
+    <solid android:color="@android:color/white" />
+
+    <!-- Optional subtle border to frame the circular image -->
+    <stroke
+        android:width="2dp"
+        android:color="#E0E0E0" />
+</shape>
